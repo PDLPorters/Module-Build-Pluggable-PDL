@@ -1,6 +1,6 @@
 package Module::Build::Pluggable::PDL;
 
-# ABSTRACT: Plugin to Module::Build to build PDL projets
+# ABSTRACT: Plugin to Module::Build to build PDL projects
 
 use strict;
 use warnings;
@@ -186,7 +186,7 @@ __END__
 
 =head1 NAME
 
-Module::Build::Pluggable::PDL - Plugin to Module::Build to build PDL projets
+Module::Build::Pluggable::PDL - Plugin to Module::Build to build PDL projects
 
 =head1 VERSION
 
