@@ -16,7 +16,7 @@
    "prereqs" : {
       "configure" : {
          "requires" : {
-            "Module::Build" : "0.40004"
+            "Module::Build" : "0.4005"
          }
       },
       "runtime" : {
@@ -35,6 +35,12 @@
             "Path::Class" : "0",
             "Test::More" : "0.87"
          }
+      }
+   },
+   "provides" : {
+      "Module::Build::Pluggable::PDL" : {
+         "file" : "lib/Module/Build/Pluggable/PDL.pm",
+         "version" : "0.221"
       }
    },
    "release_status" : "stable",
