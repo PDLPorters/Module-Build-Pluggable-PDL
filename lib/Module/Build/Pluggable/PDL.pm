@@ -4,7 +4,7 @@ package Module::Build::Pluggable::PDL;
 
 use strict;
 use warnings;
-our $VERSION = '0.221';
+our $VERSION = '0.231';
 use parent qw(Module::Build::Pluggable::Base);
 
 use PDL::Core::Dev;

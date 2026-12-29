@@ -40,7 +40,7 @@
    "provides" : {
       "Module::Build::Pluggable::PDL" : {
          "file" : "lib/Module/Build/Pluggable/PDL.pm",
-         "version" : "0.221"
+         "version" : "0.231"
       }
    },
    "release_status" : "stable",
@@ -55,6 +55,6 @@
          "url" : "http://github.com/PDLPorters/Module-Build-Pluggable-PDL"
       }
    },
-   "version" : "0.221",
+   "version" : "0.231",
    "x_serialization_backend" : "JSON::PP version 4.04"
 }
