@@ -7,10 +7,9 @@
 \.swp$
 \.swo$
 \.bak$
-\.git/
+^\.git
 ^Module-Build-Pluggable-PDL-*
 ^MANIFEST\.SKIP$
-^\.gitignore$
 ^\.build$
 ^dist.ini$
 ^README.md$
